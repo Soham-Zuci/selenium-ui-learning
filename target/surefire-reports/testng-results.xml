@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-23T12:11:28 IST" name="Surefire suite" finished-at="2026-12-23T12:13:50 IST" duration-ms="142149">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-12-23T12:11:28 IST" name="Surefire test" finished-at="2026-12-23T12:13:50 IST" duration-ms="142149">
+      <class name="runner.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:11:28 IST" name="setUpClass" finished-at="2026-12-23T12:11:28 IST" duration-ms="183" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@7634f2b]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:11:28 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:11:36 IST" duration-ms="8209" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Select and deselect checkboxes"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Checkbox functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:11:36 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:11:43 IST" duration-ms="6489" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify initial checkbox states"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Checkbox functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:11:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:11:48 IST" duration-ms="5847" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Select an option using visible text"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Dropdown functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:11:48 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:11:57 IST" duration-ms="8687" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Select an option using value"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Dropdown functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:11:57 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:12:05 IST" duration-ms="7763" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Select an option using index"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Dropdown functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:12:05 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:12:11 IST" duration-ms="6081" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify dropdown supports single selection"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Dropdown functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:12:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:12:31 IST" duration-ms="19897" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify all available dropdown options"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Dropdown functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:12:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:12:41 IST" duration-ms="9888" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Switch to the left nested frame"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Nested Frames functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:12:41 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:12:50 IST" duration-ms="9634" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Switch to the bottom frame"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Nested Frames functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:12:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:12:59 IST" duration-ms="8310" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Switch to the middle nested frame"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Nested Frames functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:12:59 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:04 IST" duration-ms="5572" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Return to the main page from nested frames"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Nested Frames functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:11 IST" duration-ms="6364" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Accept JavaScript alert"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["JavaScript Alerts functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:16 IST" duration-ms="5439" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Accept JavaScript confirmation"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["JavaScript Alerts functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:21 IST" duration-ms="4734" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Dismiss JavaScript confirmation"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["JavaScript Alerts functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:27 IST" duration-ms="5960" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Enter text into JavaScript prompt"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["JavaScript Alerts functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:27 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:32 IST" duration-ms="5610" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Dismiss JavaScript prompt"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["JavaScript Alerts functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:38 IST" duration-ms="5774" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Login with valid credentials"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:38 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-23T12:13:50 IST" duration-ms="11670" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Open and switch to a new browser window"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Multiple Windows functionality"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.TestRunner@6156496]" started-at="2026-12-23T12:13:50 IST" name="tearDownClass" finished-at="2026-12-23T12:13:50 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runner.TestRunner -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>

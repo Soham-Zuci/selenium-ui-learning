@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="runner.TestRunner" time="147.32" tests="18" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="27"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/soham/selenium-java-learning/target/test-classes:/Users/soham/selenium-java-learning/target/classes:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-java/4.39.0/selenium-java-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-api/4.39.0/selenium-api-4.39.0.jar:/Users/soham/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.39.0/selenium-chrome-driver-4.39.0.jar:/Users/soham/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.39.0/selenium-chromium-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-json/4.39.0/selenium-json-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.39.0/selenium-manager-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.39.0/selenium-devtools-v141-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.39.0/selenium-devtools-v142-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v143/4.39.0/selenium-devtools-v143-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.39.0/selenium-edge-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.39.0/selenium-firefox-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-http/4.39.0/selenium-http-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.39.0/selenium-ie-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.39.0/selenium-remote-driver-4.39.0.jar:/Users/soham/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar:/Users/soham/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/soham/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/soham/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar:/Users/soham/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-api/1.56.0/opentelemetry-api-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-context/1.56.0/opentelemetry-context-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-common/1.56.0/opentelemetry-common-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.56.0/opentelemetry-exporter-logging-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.56.0/opentelemetry-sdk-common-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.56.0/opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.56.0/opentelemetry-sdk-extension-autoconfigure-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.56.0/opentelemetry-sdk-trace-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.56.0/opentelemetry-sdk-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.56.0/opentelemetry-sdk-metrics-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.56.0/opentelemetry-sdk-logs-1.56.0.jar:/Users/soham/.m2/repository/net/bytebuddy/byte-buddy/1.18.2/byte-buddy-1.18.2.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-os/4.39.0/selenium-os-4.39.0.jar:/Users/soham/.m2/repository/org/apache/commons/commons-exec/1.6.0/commons-exec-1.6.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.39.0/selenium-safari-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-support/4.39.0/selenium-support-4.39.0.jar:/Users/soham/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/Users/soham/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/soham/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/soham/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-java/7.20.1/cucumber-java-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-core/7.20.1/cucumber-core-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-gherkin/7.20.1/cucumber-gherkin-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.20.1/cucumber-gherkin-messages-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/gherkin/28.0.0/gherkin-28.0.0.jar:/Users/soham/.m2/repository/io/cucumber/messages/24.1.0/messages-24.1.0.jar:/Users/soham/.m2/repository/io/cucumber/testng-xml-formatter/0.2.0/testng-xml-formatter-0.2.0.jar:/Users/soham/.m2/repository/io/cucumber/query/12.2.0/query-12.2.0.jar:/Users/soham/.m2/repository/io/cucumber/tag-expressions/6.1.0/tag-expressions-6.1.0.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-expressions/17.1.0/cucumber-expressions-17.1.0.jar:/Users/soham/.m2/repository/io/cucumber/datatable/7.20.1/datatable-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-plugin/7.20.1/cucumber-plugin-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/docstring/7.20.1/docstring-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/html-formatter/21.7.0/html-formatter-21.7.0.jar:/Users/soham/.m2/repository/io/cucumber/junit-xml-formatter/0.5.0/junit-xml-formatter-0.5.0.jar:/Users/soham/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/Users/soham/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-testng/7.20.1/cucumber-testng-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-picocontainer/7.20.1/cucumber-picocontainer-7.20.1.jar:/Users/soham/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:"/>
+    <property name="java.vm.vendor" value="Homebrew"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="27"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk/27.0.1.1/libexec/openjdk.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/soham/selenium-java-learning/target/surefire/surefirebooter-20261223121127945_3.jar /Users/soham/selenium-java-learning/target/surefire 2026-12-23T12-11-27_904-jvmRun1 surefire-20261223121127945_1tmp surefire_0-20261223121127945_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/soham/selenium-java-learning/target/test-classes:/Users/soham/selenium-java-learning/target/classes:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-java/4.39.0/selenium-java-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-api/4.39.0/selenium-api-4.39.0.jar:/Users/soham/.m2/repository/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-chrome-driver/4.39.0/selenium-chrome-driver-4.39.0.jar:/Users/soham/.m2/repository/com/google/auto/service/auto-service-annotations/1.1.1/auto-service-annotations-1.1.1.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-chromium-driver/4.39.0/selenium-chromium-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-json/4.39.0/selenium-json-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-manager/4.39.0/selenium-manager-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v141/4.39.0/selenium-devtools-v141-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v142/4.39.0/selenium-devtools-v142-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-devtools-v143/4.39.0/selenium-devtools-v143-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-edge-driver/4.39.0/selenium-edge-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-firefox-driver/4.39.0/selenium-firefox-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-http/4.39.0/selenium-http-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-ie-driver/4.39.0/selenium-ie-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-remote-driver/4.39.0/selenium-remote-driver-4.39.0.jar:/Users/soham/.m2/repository/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar:/Users/soham/.m2/repository/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar:/Users/soham/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/Users/soham/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar:/Users/soham/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-api/1.56.0/opentelemetry-api-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-context/1.56.0/opentelemetry-context-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-common/1.56.0/opentelemetry-common-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-exporter-logging/1.56.0/opentelemetry-exporter-logging-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-common/1.56.0/opentelemetry-sdk-common-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure-spi/1.56.0/opentelemetry-sdk-extension-autoconfigure-spi-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-extension-autoconfigure/1.56.0/opentelemetry-sdk-extension-autoconfigure-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-trace/1.56.0/opentelemetry-sdk-trace-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk/1.56.0/opentelemetry-sdk-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-metrics/1.56.0/opentelemetry-sdk-metrics-1.56.0.jar:/Users/soham/.m2/repository/io/opentelemetry/opentelemetry-sdk-logs/1.56.0/opentelemetry-sdk-logs-1.56.0.jar:/Users/soham/.m2/repository/net/bytebuddy/byte-buddy/1.18.2/byte-buddy-1.18.2.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-os/4.39.0/selenium-os-4.39.0.jar:/Users/soham/.m2/repository/org/apache/commons/commons-exec/1.6.0/commons-exec-1.6.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-safari-driver/4.39.0/selenium-safari-driver-4.39.0.jar:/Users/soham/.m2/repository/org/seleniumhq/selenium/selenium-support/4.39.0/selenium-support-4.39.0.jar:/Users/soham/.m2/repository/org/testng/testng/7.11.0/testng-7.11.0.jar:/Users/soham/.m2/repository/org/slf4j/slf4j-api/2.0.16/slf4j-api-2.0.16.jar:/Users/soham/.m2/repository/org/jcommander/jcommander/1.83/jcommander-1.83.jar:/Users/soham/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-java/7.20.1/cucumber-java-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-core/7.20.1/cucumber-core-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-gherkin/7.20.1/cucumber-gherkin-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-gherkin-messages/7.20.1/cucumber-gherkin-messages-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/gherkin/28.0.0/gherkin-28.0.0.jar:/Users/soham/.m2/repository/io/cucumber/messages/24.1.0/messages-24.1.0.jar:/Users/soham/.m2/repository/io/cucumber/testng-xml-formatter/0.2.0/testng-xml-formatter-0.2.0.jar:/Users/soham/.m2/repository/io/cucumber/query/12.2.0/query-12.2.0.jar:/Users/soham/.m2/repository/io/cucumber/tag-expressions/6.1.0/tag-expressions-6.1.0.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-expressions/17.1.0/cucumber-expressions-17.1.0.jar:/Users/soham/.m2/repository/io/cucumber/datatable/7.20.1/datatable-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-plugin/7.20.1/cucumber-plugin-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/docstring/7.20.1/docstring-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/html-formatter/21.7.0/html-formatter-21.7.0.jar:/Users/soham/.m2/repository/io/cucumber/junit-xml-formatter/0.5.0/junit-xml-formatter-0.5.0.jar:/Users/soham/.m2/repository/io/cucumber/ci-environment/10.0.1/ci-environment-10.0.1.jar:/Users/soham/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-testng/7.20.1/cucumber-testng-7.20.1.jar:/Users/soham/.m2/repository/io/cucumber/cucumber-picocontainer/7.20.1/cucumber-picocontainer-7.20.1.jar:/Users/soham/.m2/repository/org/picocontainer/picocontainer/2.15/picocontainer-2.15.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/soham"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-11-17"/>
+    <property name="java.home" value="/opt/homebrew/Cellar/openjdk/27.0.1.1/libexec/openjdk.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/soham/selenium-java-learning"/>
+    <property name="java.vm.compressedOopsMode" value="Non-zero disjoint base"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/soham/selenium-java-learning/target/surefire/surefirebooter-20261223121127945_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="27.0.1.1"/>
+    <property name="user.name" value="soham"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="27.2.1"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Homebrew"/>
+    <property name="localRepository" value="/Users/soham/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/n6/mx1ksh9949901kyl_565045h0000gp/T/"/>
+    <property name="java.version" value="27.0.1.1"/>
+    <property name="user.dir" value="/Users/soham/selenium-java-learning"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/soham/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Homebrew"/>
+    <property name="java.vm.version" value="27.0.1.1"/>
+    <property name="stdin.encoding" value="UTF-8"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="java.class.version" value="71.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Select and deselect checkboxes&quot;, &quot;Checkbox functionality&quot;](1)" classname="runner.TestRunner" time="8.209">
+    <system-out><![CDATA[
+Scenario: Select and deselect checkboxes   # src/test/resources/features/checkboxes.feature:4
+Browser launched successfully!
+  Given the user is on the checkboxes page # stepdefinitions.GivenSteps.userIsOnCheckboxesPage()
+  When the user selects checkbox 1         # stepdefinitions.WhenSteps.selectCheckbox1()
+  And the user deselects checkbox 2        # stepdefinitions.WhenSteps.deselectCheckbox2()
+  Then checkbox 1 should be selected       # stepdefinitions.ThenSteps.verifyCheckbox1Selected()
+  And checkbox 2 should not be selected    # stepdefinitions.ThenSteps.verifyCheckbox2NotSelected()
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+Dec 23, 2026 12:11:29 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:11:29 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify initial checkbox states&quot;, &quot;Checkbox functionality&quot;](2)" classname="runner.TestRunner" time="6.486">
+    <system-out><![CDATA[
+Scenario: Verify initial checkbox states   # src/test/resources/features/checkboxes.feature:10
+Browser launched successfully!
+  Given the user is on the checkboxes page # stepdefinitions.GivenSteps.userIsOnCheckboxesPage()
+  Then checkbox 1 should not be selected   # stepdefinitions.ThenSteps.verifyCheckbox1NotSelected()
+  And checkbox 2 should be selected        # stepdefinitions.ThenSteps.verifyCheckbox2InitiallySelected()
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:11:37 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:11:37 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Select an option using visible text&quot;, &quot;Dropdown functionality&quot;](3)" classname="runner.TestRunner" time="5.847">
+    <system-out><![CDATA[
+Scenario: Select an option using visible text            # src/test/resources/features/dropdown.feature:4
+Browser launched successfully!
+  Given the user is on the dropdown page                 # stepdefinitions.GivenSteps.userIsOnDropdownPage()
+  When the user selects "Option 1" using visible text    # stepdefinitions.WhenSteps.selectUsingVisibleText(java.lang.String)
+  Then the selected dropdown option should be "Option 1" # stepdefinitions.ThenSteps.verifySelectedDropdownOption(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:11:43 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:11:43 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Select an option using value&quot;, &quot;Dropdown functionality&quot;](4)" classname="runner.TestRunner" time="8.687">
+    <system-out><![CDATA[
+Scenario: Select an option using value                   # src/test/resources/features/dropdown.feature:9
+Browser launched successfully!
+  Given the user is on the dropdown page                 # stepdefinitions.GivenSteps.userIsOnDropdownPage()
+  When the user selects an option using value "2"        # stepdefinitions.WhenSteps.selectUsingValue(java.lang.String)
+  Then the selected dropdown option should be "Option 2" # stepdefinitions.ThenSteps.verifySelectedDropdownOption(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:11:49 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:11:49 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Select an option using index&quot;, &quot;Dropdown functionality&quot;](5)" classname="runner.TestRunner" time="7.762">
+    <system-out><![CDATA[
+Scenario: Select an option using index                   # src/test/resources/features/dropdown.feature:14
+Browser launched successfully!
+  Given the user is on the dropdown page                 # stepdefinitions.GivenSteps.userIsOnDropdownPage()
+  When the user selects an option using index 1          # stepdefinitions.WhenSteps.selectUsingIndex(int)
+  Then the selected dropdown option should be "Option 1" # stepdefinitions.ThenSteps.verifySelectedDropdownOption(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:11:58 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:11:58 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify dropdown supports single selection&quot;, &quot;Dropdown functionality&quot;](6)" classname="runner.TestRunner" time="6.081">
+    <system-out><![CDATA[
+Scenario: Verify dropdown supports single selection        # src/test/resources/features/dropdown.feature:19
+Browser launched successfully!
+  Given the user is on the dropdown page                   # stepdefinitions.GivenSteps.userIsOnDropdownPage()
+  Then the dropdown should not support multiple selections # stepdefinitions.ThenSteps.verifyDropdownIsNotMultiple()
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:12:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:12:06 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify all available dropdown options&quot;, &quot;Dropdown functionality&quot;](7)" classname="runner.TestRunner" time="19.897">
+    <system-out><![CDATA[
+Scenario: Verify all available dropdown options          # src/test/resources/features/dropdown.feature:23
+Browser launched successfully!
+  Given the user is on the dropdown page                 # stepdefinitions.GivenSteps.userIsOnDropdownPage()
+  Then the dropdown should contain all available options # stepdefinitions.ThenSteps.verifyAllDropdownOptions()
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:12:12 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:12:12 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Switch to the left nested frame&quot;, &quot;Nested Frames functionality&quot;](8)" classname="runner.TestRunner" time="9.889">
+    <system-out><![CDATA[
+Scenario: Switch to the left nested frame        # src/test/resources/features/frames.feature:4
+Browser launched successfully!
+  Given the user is on the frames page           # stepdefinitions.GivenSteps.userIsOnFramesPage()
+  When the user opens nested frames              # stepdefinitions.WhenSteps.openNestedFrames()
+  And the user switches to the left nested frame # stepdefinitions.WhenSteps.switchToLeftNestedFrame()
+  Then the frame should display "LEFT"           # stepdefinitions.ThenSteps.verifyFrameText(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:12:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:12:32 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Switch to the bottom frame&quot;, &quot;Nested Frames functionality&quot;](9)" classname="runner.TestRunner" time="9.635">
+    <system-out><![CDATA[
+Scenario: Switch to the bottom frame        # src/test/resources/features/frames.feature:10
+Browser launched successfully!
+  Given the user is on the frames page      # stepdefinitions.GivenSteps.userIsOnFramesPage()
+  When the user opens nested frames         # stepdefinitions.WhenSteps.openNestedFrames()
+  And the user switches to the bottom frame # stepdefinitions.WhenSteps.switchToBottomFrame()
+  Then the frame should display "BOTTOM"    # stepdefinitions.ThenSteps.verifyFrameText(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:12:41 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:12:41 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Switch to the middle nested frame&quot;, &quot;Nested Frames functionality&quot;](10)" classname="runner.TestRunner" time="8.311">
+    <system-out><![CDATA[
+Scenario: Switch to the middle nested frame        # src/test/resources/features/frames.feature:16
+Browser launched successfully!
+  Given the user is on the frames page             # stepdefinitions.GivenSteps.userIsOnFramesPage()
+  When the user opens nested frames                # stepdefinitions.WhenSteps.openNestedFrames()
+  And the user switches to the middle nested frame # stepdefinitions.WhenSteps.switchToMiddleNestedFrame()
+  Then the frame should display "MIDDLE"           # stepdefinitions.ThenSteps.verifyFrameText(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:12:51 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:12:51 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Return to the main page from nested frames&quot;, &quot;Nested Frames functionality&quot;](11)" classname="runner.TestRunner" time="5.572">
+    <system-out><![CDATA[
+Scenario: Return to the main page from nested frames   # src/test/resources/features/frames.feature:22
+Browser launched successfully!
+  Given the user is on the frames page                 # stepdefinitions.GivenSteps.userIsOnFramesPage()
+  When the user opens nested frames                    # stepdefinitions.WhenSteps.openNestedFrames()
+  And the user switches to the left nested frame       # stepdefinitions.WhenSteps.switchToLeftNestedFrame()
+  And the user returns to the main content             # stepdefinitions.WhenSteps.returnToMainContent()
+  Then the current URL should contain "/nested_frames" # stepdefinitions.ThenSteps.verifyCurrentUrl(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:12:59 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:12:59 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Accept JavaScript alert&quot;, &quot;JavaScript Alerts functionality&quot;](12)" classname="runner.TestRunner" time="6.364">
+    <system-out><![CDATA[
+Scenario: Accept JavaScript alert                                     # src/test/resources/features/javascript-alerts.feature:3
+Browser launched successfully!
+  Given the user is on the JavaScript alerts page                     # stepdefinitions.GivenSteps.userIsOnJavaScriptAlertsPage()
+  When the user clicks the JavaScript alert button                    # stepdefinitions.WhenSteps.clickJavaScriptAlert()
+  And the user verifies the alert text                                # stepdefinitions.WhenSteps.verifyAlertText()
+  And the user accepts the alert                                      # stepdefinitions.WhenSteps.acceptAlert()
+  Then the alert result should be "You successfully clicked an alert" # stepdefinitions.ThenSteps.verifyAlertResult(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:13:05 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:13:05 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Accept JavaScript confirmation&quot;, &quot;JavaScript Alerts functionality&quot;](13)" classname="runner.TestRunner" time="5.438">
+    <system-out><![CDATA[
+Scenario: Accept JavaScript confirmation             # src/test/resources/features/javascript-alerts.feature:10
+Browser launched successfully!
+  Given the user is on the JavaScript alerts page    # stepdefinitions.GivenSteps.userIsOnJavaScriptAlertsPage()
+  When the user clicks the JavaScript confirm button # stepdefinitions.WhenSteps.clickJavaScriptConfirm()
+  And the user verifies the confirm text             # stepdefinitions.WhenSteps.verifyConfirmText()
+  And the user accepts the alert                     # stepdefinitions.WhenSteps.acceptAlert()
+  Then the alert result should be "You clicked: Ok"  # stepdefinitions.ThenSteps.verifyAlertResult(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:13:11 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:13:11 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Dismiss JavaScript confirmation&quot;, &quot;JavaScript Alerts functionality&quot;](14)" classname="runner.TestRunner" time="4.735">
+    <system-out><![CDATA[
+Scenario: Dismiss JavaScript confirmation               # src/test/resources/features/javascript-alerts.feature:17
+Browser launched successfully!
+  Given the user is on the JavaScript alerts page       # stepdefinitions.GivenSteps.userIsOnJavaScriptAlertsPage()
+  When the user clicks the JavaScript confirm button    # stepdefinitions.WhenSteps.clickJavaScriptConfirm()
+  And the user verifies the confirm text                # stepdefinitions.WhenSteps.verifyConfirmText()
+  And the user dismisses the alert                      # stepdefinitions.WhenSteps.dismissAlert()
+  Then the alert result should be "You clicked: Cancel" # stepdefinitions.ThenSteps.verifyAlertResult(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:13:17 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:13:17 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Enter text into JavaScript prompt&quot;, &quot;JavaScript Alerts functionality&quot;](15)" classname="runner.TestRunner" time="5.96">
+    <system-out><![CDATA[
+Scenario: Enter text into JavaScript prompt                    # src/test/resources/features/javascript-alerts.feature:24
+Browser launched successfully!
+  Given the user is on the JavaScript alerts page              # stepdefinitions.GivenSteps.userIsOnJavaScriptAlertsPage()
+  When the user clicks the JavaScript prompt button            # stepdefinitions.WhenSteps.clickJavaScriptPrompt()
+  And the user verifies the prompt text                        # stepdefinitions.WhenSteps.verifyPromptText()
+  And the user enters "Captain" into the prompt and accepts it # stepdefinitions.WhenSteps.enterTextIntoPrompt(java.lang.String)
+  Then the alert result should be "You entered: Captain"       # stepdefinitions.ThenSteps.verifyAlertResult(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:13:22 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:13:22 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Dismiss JavaScript prompt&quot;, &quot;JavaScript Alerts functionality&quot;](16)" classname="runner.TestRunner" time="5.609">
+    <system-out><![CDATA[
+Scenario: Dismiss JavaScript prompt                   # src/test/resources/features/javascript-alerts.feature:31
+Browser launched successfully!
+  Given the user is on the JavaScript alerts page     # stepdefinitions.GivenSteps.userIsOnJavaScriptAlertsPage()
+  When the user clicks the JavaScript prompt button   # stepdefinitions.WhenSteps.clickJavaScriptPrompt()
+  And the user verifies the prompt text               # stepdefinitions.WhenSteps.verifyPromptText()
+  And the user dismisses the alert                    # stepdefinitions.WhenSteps.dismissAlert()
+  Then the alert result should be "You entered: null" # stepdefinitions.ThenSteps.verifyAlertResult(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:13:27 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:13:27 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Login with valid credentials&quot;, &quot;Login functionality&quot;](17)" classname="runner.TestRunner" time="5.774">
+    <system-out><![CDATA[
+Scenario: Login with valid credentials                  # src/test/resources/features/login.feature:4
+Browser launched successfully!
+  Given the user is on the login page                   # stepdefinitions.GivenSteps.userIsOnLoginPage()
+  When the user enters valid username and password      # stepdefinitions.WhenSteps.userEntersValidCredentials()
+  And the user clicks the login button                  # stepdefinitions.WhenSteps.userClicksLoginButton()
+  Then the user should see the successful login message # stepdefinitions.ThenSteps.userShouldSeeSuccessfulLoginMessage()
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:13:33 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:13:33 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Open and switch to a new browser window&quot;, &quot;Multiple Windows functionality&quot;](18)" classname="runner.TestRunner" time="11.67">
+    <system-out><![CDATA[
+Scenario: Open and switch to a new browser window      # src/test/resources/features/windows.feature:3
+Browser launched successfully!
+  Given the user is on the windows page                # stepdefinitions.GivenSteps.userIsOnWindowsPage()
+  When the user opens a new browser window             # stepdefinitions.WhenSteps.openNewBrowserWindow()
+  Then the new window title should be "New Window"     # stepdefinitions.ThenSteps.verifyNewWindowTitle(java.lang.String)
+  And exactly two browser windows should be open       # stepdefinitions.ThenSteps.verifyWindowCount()
+  When the user switches back to the parent window     # stepdefinitions.WhenSteps.switchBackToParentWindow()
+  Then the parent window URL should contain "/windows" # stepdefinitions.ThenSteps.verifyParentWindowUrl(java.lang.String)
+Browser closed successfully!
+]]></system-out>
+    <system-err><![CDATA[Dec 23, 2026 12:13:39 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 159
+Dec 23, 2026 12:13:39 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 159.0.8154.113. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+</testsuite>
